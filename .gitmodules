@@ -1,0 +1,9 @@
+[submodule "lunar-mca-digital-twin"]
+	path = lunar-mca-digital-twin
+	url = https://github.com/ilex-dallascollege-travis/lunar-mca-digital-twin.git
+[submodule "lunar-night-thermal-sim"]
+	path = lunar-night-thermal-sim
+	url = https://github.com/ilex-dallascollege-travis/lunar-night-thermal-sim.git
+[submodule "lunar-trn-hazard-sim"]
+	path = lunar-trn-hazard-sim
+	url = https://github.com/ilex-dallascollege-travis/lunar-trn-hazard-sim.git
